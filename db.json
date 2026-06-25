@@ -1,0 +1,65 @@
+{
+   
+  "users": [
+    {
+      "id": 1,
+      "name": "Aisha",
+      "email": "aisha@example.com",
+      "role": "Student"
+    },
+    {
+      "id": 2,
+      "name": "Rahul",
+      "email": "rahul@example.com",
+      "role": "Employee"
+    },
+    {
+      "id": 3,
+      "name": "Neha",
+      "email": "neha@example.com",
+      "role": "Teacher"
+    },
+    {
+      "id": 4,
+      "name": "Arjun",
+      "email": "arjun@example.com",
+      "role": "Student"
+    },
+    {
+      "id": 5,
+      "name": "Priya",
+      "email": "priya@example.com",
+      "role": "Employee"
+    },
+    {
+      "id": 6,
+      "name": "Vivek",
+      "email": "vivek@example.com",
+      "role": "Teacher"
+    },
+    {
+      "id": 7,
+      "name": "Meera",
+      "email": "meera@example.com",
+      "role": "Student"
+    },
+    {
+      "id": 8,
+      "name": "Anil",
+      "email": "anil@example.com",
+      "role": "Employee"
+    },
+    {
+      "id": 9,
+      "name": "Sana",
+      "email": "sana@example.com",
+      "role": "Teacher"
+    },
+    {
+      "id": 10,
+      "name": "Kiran",
+      "email": "kiran@example.com",
+      "role": "Student"
+    }
+  ]
+}
